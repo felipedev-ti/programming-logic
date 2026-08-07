@@ -68,6 +68,6 @@ python exercise-01.py
 
 ## 👤 Author
 
-**Felipe Busquets Carreira**
-Software Engineering student — CEULP/ULBRA
+**Felipe Busquets Carreira**.
+Software Engineering student - CEULP/ULBRA
 [GitHub](https://github.com/felipedev-ti) · [LinkedIn](https://linkedin.com/in/felipe-carreira-ba15093b4/)
